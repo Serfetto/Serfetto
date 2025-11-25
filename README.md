@@ -61,6 +61,25 @@
 ## Хакатоны
 <div align="center">
 
+  ### Лидеры цифрофой трансформации 2025 - 1 место
+</div>
+<div align="center">
+
+  ![Gazprombanktech](https://github.com/Serfetto/Serfetto/blob/main/assets/Gazprombanktech.png)
+</div>
+
+#### Проблематика:
+
+Разработайте сервис для менеджеров Газпромбанка, который позволит эффективно отслеживать сильные и слабые стороны ключевых банковских продуктов и услуг. Для этого необходимо кластеризовать отзывы реальных клиентов.
+На сервисе должна быть реализована возможность анализа динамики количества отзывов по разным продуктам и услугам банка, а также визуализация изменения тональности этих отзывов (положительный, нейтральный, отрицательный).
+
+#### Ссылки:
+- [Сертификат](https://drive.google.com/file/d/1M7-Tzjs9Ik7dWVEvWVww_d4DB3QwlprT/view?usp=sharing)
+- [Презентация](https://docs.google.com/presentation/d/1GzRAvF1WKydzJduS6Itdqpw77n5eIRh9/edit?usp=drive_link&ouid=113575811878141834460&rtpof=true&sd=true)
+- [Решение](https://github.com/Serfetto/best-team-solution)
+
+<div align="center">
+
   ### TECH SQUAD: МИССИЯ «ИИ» - 1 место
 </div>
 <div align="center">
